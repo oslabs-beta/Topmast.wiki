@@ -1,12 +1,14 @@
 
 ## Stage One
 make it work
+- comment code 
 - charts displaying real data
-- filter dashboard list to display running containers first
-- subscribe to data streams rather than running commands
+- clean up weird tests and junk
 
 ## Stage Two
 improve it
+- filter dashboard list to display running containers first
+- subscribe to data streams rather than running commands
 - searchable logs
 - container view has that container's logs too?
 - filter/alerts for really bad container situations (errors, crash, super high usage)
