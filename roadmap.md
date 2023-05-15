@@ -3,7 +3,7 @@
 make it work
 - comment code 
 - charts displaying real data
-- clean up weird tests and junk
+- clean up and organize code
 
 ## Stage Two
 improve it
@@ -17,3 +17,4 @@ improve it
 rebuild it
 - build as web app framed in extension
 - persistent data storage
+- companion VSCode extension
